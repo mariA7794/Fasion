@@ -110,14 +110,11 @@ app/build/outputs/apk/debug/app-debug.apk
 - Главная страница и каталог товаров.
 
  <img width="576" height="1280" alt="photo_2026-12-27_04-09-36" src="https://github.com/user-attachments/assets/a3b16305-eb40-4943-9dc0-449ed271314d" />
-
+<img width="576" height="1280" alt="photo_2026-12-27_04-09-37" src="https://github.com/user-attachments/assets/2258ed60-33f0-4260-9f74-1d8bc810820c" />
 - Карточка товара.
-
- <img width="576" height="1280" alt="photo_2026-12-27_04-09-37" src="https://github.com/user-attachments/assets/2258ed60-33f0-4260-9f74-1d8bc810820c" />
-
-- Избранное.
-
  <img width="576" height="1280" alt="photo_2026-12-27_04-09-39" src="https://github.com/user-attachments/assets/c7579f25-dd69-4b97-ba61-47f147ca478b" />
+- Избранное.
+<img width="576" height="1280" alt="photo_2026-12-27_04-18-17" src="https://github.com/user-attachments/assets/f803ffcb-2177-49df-a0d0-42992eed2999" />
 
 - Корзина.
 
