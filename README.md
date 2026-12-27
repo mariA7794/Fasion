@@ -102,7 +102,8 @@ app/build/outputs/apk/debug/app-debug.apk
 
 - Экран авторизации.
 
-- <img width="576" height="1280" alt="photo_2026-12-27_04-09-32" src="https://github.com/user-attachments/assets/2dd03553-3a0a-45fc-8c08-1f0a72d9e20c" />
+<img width="576" height="1280" alt="photo_2026-12-27_04-15-20" src="https://github.com/user-attachments/assets/156de3ba-6a07-4390-95b1-2d2a8481bf7e" />
+
 
 - Главная страница и каталог товаров.
 
