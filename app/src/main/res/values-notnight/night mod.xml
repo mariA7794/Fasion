@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Тёмная палитра FASHIONSTORE -->
+    <color name="store_background">#171615</color>
+    <color name="store_surface">#252321</color>
+    <color name="store_text">#F3EEE8</color>
+    <color name="store_text_secondary">#B8AAA0</color>
+    <color name="store_primary">#745746</color>
+    <color name="store_accent">#B08D73</color>
+    <color name="store_border">#403A35</color>
+    <color name="store_input">#302C28</color>
+
+</resources>

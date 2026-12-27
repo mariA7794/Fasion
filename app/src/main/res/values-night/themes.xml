@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.Fasion" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/store_primary</item>
+        <item name="colorOnPrimary">#FFFFFFFF</item>
+
+        <item name="colorSecondary">@color/store_accent</item>
+        <item name="colorOnSecondary">#FFFFFFFF</item>
+
+        <item name="colorSurface">@color/store_surface</item>
+        <item name="colorOnSurface">@color/store_text</item>
+
+        <item name="colorSurfaceVariant">@color/store_input</item>
+        <item name="colorOnSurfaceVariant">@color/store_text_secondary</item>
+
+        <item name="colorOutline">@color/store_border</item>
+
+        <item name="colorPrimaryContainer">@color/store_primary</item>
+        <item name="colorOnPrimaryContainer">#FFFFFFFF</item>
+
+        <item name="android:colorBackground">@color/store_background</item>
+        <item name="android:windowBackground">@color/store_background</item>
+
+        <item name="android:statusBarColor">@color/store_background</item>
+        <item name="android:navigationBarColor">@color/store_background</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+    <style name="Theme.Fasion" parent="Base.Theme.Fasion" />
+
+</resources>

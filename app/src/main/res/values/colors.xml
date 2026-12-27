@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Старые цвета оставляем для совместимости -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Светлая палитра FASHIONSTORE -->
+    <color name="store_background">#F8F5F0</color>
+    <color name="store_surface">#FFFFFF</color>
+    <color name="store_text">#49372F</color>
+    <color name="store_text_secondary">#88776B</color>
+    <color name="store_primary">#9A7661</color>
+    <color name="store_accent">#C5A58B</color>
+    <color name="store_border">#E5DDD4</color>
+    <color name="store_input">#F1ECE6</color>
+
+</resources>

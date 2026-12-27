@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/store_background"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Моя корзина"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/store_text"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:id="@+id/emptyCartText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ваша корзина пока пуста"
+        android:textSize="17sp"
+        android:textColor="@color/store_text_secondary"
+        android:gravity="center"
+        android:padding="20dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/cartRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/cartTotal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Итого: 0 ₽"
+        android:textSize="21sp"
+        android:textStyle="bold"
+        android:textColor="@color/store_text"
+        android:padding="12dp" />
+
+    <Button
+        android:id="@+id/checkoutButton"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="ОФОРМИТЬ ЗАКАЗ"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/store_primary" />
+
+    <Button
+        android:id="@+id/orderHistoryButton"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="ИСТОРИЯ ЗАКАЗОВ"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/store_accent"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>

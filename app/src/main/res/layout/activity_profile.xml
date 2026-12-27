@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/store_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="МОЙ ПРОФИЛЬ"
+            android:textSize="13sp"
+            android:textColor="@color/store_text_secondary"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="22dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="@color/store_surface"
+            android:padding="18dp"
+            android:layout_marginBottom="20dp">
+
+            <ImageView
+                android:id="@+id/profileAvatar"
+                android:layout_width="85dp"
+                android:layout_height="85dp"
+                android:src="@android:drawable/ic_menu_camera"
+                android:scaleType="centerCrop"
+                android:background="@color/store_input"
+                android:padding="0dp"
+                android:clipToOutline="true"
+                android:contentDescription="Аватар пользователя" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="16dp">
+
+                <TextView
+                    android:id="@+id/profileUserName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Ваше имя"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/store_text" />
+
+                <TextView
+                    android:id="@+id/profileEmail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Ваша почта"
+                    android:textSize="13sp"
+                    android:textColor="@color/store_text_secondary"
+                    android:layout_marginTop="5dp" />
+
+                <TextView
+                    android:id="@+id/profileEditButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Редактировать профиль →"
+                    android:textSize="13sp"
+                    android:textColor="@color/store_accent"
+                    android:layout_marginTop="10dp" />
+
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="МОИ ПОКУПКИ"
+            android:textSize="12sp"
+            android:textColor="@color/store_text_secondary"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/profileMyOrdersButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Мои заказы"
+            android:textColor="@color/store_text"
+            android:backgroundTint="@color/store_surface" />
+
+        <Button
+            android:id="@+id/profileHistoryButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="История заказов"
+            android:textColor="@color/store_text"
+            android:backgroundTint="@color/store_surface" />
+
+        <Button
+            android:id="@+id/profileFavoritesButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Избранное"
+            android:textColor="@color/store_text"
+            android:backgroundTint="@color/store_surface" />
+
+        <Button
+            android:id="@+id/profileReturnButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Возврат товара"
+            android:textColor="@color/store_text"
+            android:backgroundTint="@color/store_surface" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="НАСТРОЙКИ И ПОМОЩЬ"
+            android:textSize="12sp"
+            android:textColor="@color/store_text_secondary"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/profileSupportButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Связаться с поддержкой"
+            android:textColor="@color/store_text"
+            android:backgroundTint="@color/store_surface" />
+
+        <Button
+            android:id="@+id/profileThemeButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Оформление приложения"
+            android:textColor="@color/store_text"
+            android:backgroundTint="@color/store_surface" />
+
+        <Button
+            android:id="@+id/profileLogoutButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Выйти из аккаунта"
+            android:textColor="#D47C72"
+            android:backgroundTint="@color/store_surface"
+            android:layout_marginTop="22dp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5F0"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="ОФОРМЛЕНИЕ ЗАКАЗА"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#49372F"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ваш заказ"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#49372F"
+            android:layout_marginBottom="10dp" />
+
+        <LinearLayout
+            android:id="@+id/orderProductsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="12dp"
+            android:layout_marginBottom="22dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Получатель"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#49372F"
+            android:layout_marginBottom="10dp" />
+
+        <EditText
+            android:id="@+id/orderName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Имя получателя"
+            android:inputType="textPersonName"
+            android:padding="12dp"
+            android:backgroundTint="#9A7661"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Способ получения"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#49372F"
+            android:layout_marginBottom="10dp" />
+
+        <RadioGroup
+            android:id="@+id/deliveryGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="12dp">
+
+            <RadioButton
+                android:id="@+id/pickupRadio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Пункт выдачи"
+                android:textColor="#49372F"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/courierRadio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Курьерская доставка"
+                android:textColor="#49372F" />
+
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/deliveryAddressLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Адрес пункта выдачи"
+            android:textSize="16sp"
+            android:textColor="#49372F"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/orderAddress"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:hint="Укажите адрес или пункт выдачи"
+            android:gravity="top"
+            android:inputType="textPostalAddress|textMultiLine"
+            android:padding="12dp"
+            android:backgroundTint="#9A7661"
+            android:layout_marginBottom="22dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Способ оплаты"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#49372F"
+            android:layout_marginBottom="10dp" />
+
+        <RadioGroup
+            android:id="@+id/paymentGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="12dp">
+
+            <RadioButton
+                android:id="@+id/cardRadio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Банковская карта"
+                android:textColor="#49372F"
+                android:checked="true" />
+
+            <RadioButton
+                android:id="@+id/cashRadio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Оплата при получении"
+                android:textColor="#49372F" />
+
+            <RadioButton
+                android:id="@+id/sbpRadio"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="СБП"
+                android:textColor="#49372F" />
+
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/deliveryDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ожидаемая дата доставки"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#49372F"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="18dp" />
+
+        <TextView
+            android:id="@+id/orderTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Итого: 0 ₽"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:textColor="#49372F"
+            android:layout_marginBottom="20dp" />
+
+        <Button
+            android:id="@+id/confirmOrderButton"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="ПОДТВЕРДИТЬ ЗАКАЗ"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:backgroundTint="#49372F" />
+
+    </LinearLayout>
+</ScrollView>

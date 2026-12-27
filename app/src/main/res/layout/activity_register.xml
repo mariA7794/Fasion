@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="28dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FASHIONSTORE"
+        android:textColor="#49372F"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="35dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Создать аккаунт"
+        android:textColor="#49372F"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="25dp" />
+
+    <EditText
+        android:id="@+id/registerName"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Ваше имя"
+        android:inputType="textPersonName"
+        android:padding="14dp"
+        android:backgroundTint="#B8A69B" />
+
+    <EditText
+        android:id="@+id/registerEmail"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Электронная почта"
+        android:inputType="textEmailAddress"
+        android:padding="14dp"
+        android:layout_marginTop="14dp"
+        android:backgroundTint="#B8A69B" />
+
+    <EditText
+        android:id="@+id/registerPassword"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Пароль"
+        android:inputType="textPassword"
+        android:padding="14dp"
+        android:layout_marginTop="14dp"
+        android:backgroundTint="#B8A69B" />
+
+    <EditText
+        android:id="@+id/registerConfirmPassword"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Повторите пароль"
+        android:inputType="textPassword"
+        android:padding="14dp"
+        android:layout_marginTop="14dp"
+        android:backgroundTint="#B8A69B" />
+
+    <Button
+        android:id="@+id/registerButton"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="ЗАРЕГИСТРИРОВАТЬСЯ"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#49372F"
+        android:layout_marginTop="28dp" />
+
+    <TextView
+        android:id="@+id/backToLogin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Уже есть аккаунт? Войти"
+        android:textColor="#49372F"
+        android:textSize="15sp"
+        android:gravity="center"
+        android:padding="18dp" />
+
+</LinearLayout>
