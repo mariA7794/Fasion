@@ -118,7 +118,8 @@ app/build/outputs/apk/debug/app-debug.apk
 
 - Корзина.
 
- <img width="576" height="1280" alt="photo_2026-12-27_04-09-40" src="https://github.com/user-attachments/assets/60fe81a1-ac9b-46bb-9614-84617d2342c2" />
+ <img width="576" height="1280" alt="photo_2026-12-27_04-19-10" src="https://github.com/user-attachments/assets/3bcc911d-87c8-4033-b1fa-d012fce0de15" />
+
 
 - Профиль пользователя.
 
