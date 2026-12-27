@@ -100,20 +100,34 @@ app/build/outputs/apk/debug/app-debug.apk
 
 Здесь размещаются изображения основных экранов приложения:
 
-- Экран авторизации.<img width="576" height="1280" alt="photo_2026-12-27_04-09-32" src="https://github.com/user-attachments/assets/2dd03553-3a0a-45fc-8c08-1f0a72d9e20c" />
+- Экран авторизации.
 
-- Главная страница и каталог товаров.<img width="576" height="1280" alt="photo_2026-12-27_04-09-36" src="https://github.com/user-attachments/assets/a3b16305-eb40-4943-9dc0-449ed271314d" />
+- <img width="576" height="1280" alt="photo_2026-12-27_04-09-32" src="https://github.com/user-attachments/assets/2dd03553-3a0a-45fc-8c08-1f0a72d9e20c" />
+
+- Главная страница и каталог товаров.
+
+- <img width="576" height="1280" alt="photo_2026-12-27_04-09-36" src="https://github.com/user-attachments/assets/a3b16305-eb40-4943-9dc0-449ed271314d" />
 <img width="576" height="1280" alt="photo_2026-12-27_04-09-32" src="https://github.com/user-attachments/assets/44a4e88f-d27c-4859-876d-ff3b8f55c33e" />
 
-- Карточка товара.<img width="576" height="1280" alt="photo_2026-12-27_04-09-37" src="https://github.com/user-attachments/assets/2258ed60-33f0-4260-9f74-1d8bc810820c" />
+- Карточка товара.
 
-- Избранное.<img width="576" height="1280" alt="photo_2026-12-27_04-09-39" src="https://github.com/user-attachments/assets/c7579f25-dd69-4b97-ba61-47f147ca478b" />
+- <img width="576" height="1280" alt="photo_2026-12-27_04-09-37" src="https://github.com/user-attachments/assets/2258ed60-33f0-4260-9f74-1d8bc810820c" />
 
-- Корзина.<img width="576" height="1280" alt="photo_2026-12-27_04-09-40" src="https://github.com/user-attachments/assets/60fe81a1-ac9b-46bb-9614-84617d2342c2" />
+- Избранное.
 
-- Профиль пользователя.<img width="576" height="1280" alt="photo_2026-12-27_04-09-41 (2)" src="https://github.com/user-attachments/assets/a71e1cf7-e6c7-4fbf-bb73-d9a672a77301" />
+- <img width="576" height="1280" alt="photo_2026-12-27_04-09-39" src="https://github.com/user-attachments/assets/c7579f25-dd69-4b97-ba61-47f147ca478b" />
 
-- Панель администратора.<img width="576" height="1280" alt="photo_2026-12-27_04-09-43 (2)" src="https://github.com/user-attachments/assets/62b3a6ed-095d-4d65-956a-713d9a39665e" />
+- Корзина.
+
+- <img width="576" height="1280" alt="photo_2026-12-27_04-09-40" src="https://github.com/user-attachments/assets/60fe81a1-ac9b-46bb-9614-84617d2342c2" />
+
+- Профиль пользователя.
+
+- <img width="576" height="1280" alt="photo_2026-12-27_04-09-41 (2)" src="https://github.com/user-attachments/assets/a71e1cf7-e6c7-4fbf-bb73-d9a672a77301" />
+
+- Панель администратора.
+
+- <img width="576" height="1280" alt="photo_2026-12-27_04-09-43 (2)" src="https://github.com/user-attachments/assets/62b3a6ed-095d-4d65-956a-713d9a39665e" />
 <img width="576" height="1280" alt="photo_2026-12-27_04-09-43" src="https://github.com/user-attachments/assets/8caa1603-ef8e-49f0-b4b9-8f810c65a6e5" />
 
 
